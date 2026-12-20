@@ -15,12 +15,12 @@ My notes from hands-on cybersecurity training on TryHackMe, focused on blue team
 
 ## Rooms
 
- Junior Security Analyst Intro : A day in the life of a SOC analyst [notes](notes/junior-security-analyst-intro.md) 
- SOC Role in Blue Team :SOC roles and career progression [notes](notes/soc-role-in-blue-team.md) 
- Network Traffic Basics : Collecting and analysing network traffic  [notes](notes/network-traffic-basics.md) 
- Network Security Essentials : Monitoring and protecting a network [notes](notes/network-security-essentials.md) 
- Network Discovery Detection: Spotting attacker scans  [notes](notes/network-discovery-detection.md) 
- Phishing Emails in Action: indicators of phishing  [notes](notes/phishing-emails-in-action.md) 
+ Junior Security Analyst Intro : A day in the life of a SOC analyst 
+ SOC Role in Blue Team :SOC roles and career progression 
+ Network Traffic Basics : Collecting and analysing network traffic 
+ Network Security Essentials : Monitoring and protecting a network 
+ Network Discovery Detection: Spotting attacker scans  
+ Phishing Emails in Action: indicators of phishing  
  Snort: Intrusion detection 
 
 
